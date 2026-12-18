@@ -35,3 +35,5 @@ Welcome! I build fast, 100% static, zero-login **gaming math calculators, strate
 ### Engineering Principles
 - **Zero login, zero backend latency** — every formula runs 100% client-side in pure HTML/CSS/JS.
 - **Crawler & AI-search friendly** — static pre-rendered lookup tables, JSON-LD `SoftwareApplication` / `FAQPage`, `llms.txt`, and `hreflang` (including `zh-CN`) across all localized editions.
+
+| **⚔️ Crypt Survivors (2D Pixel Roguelike)** | Free 60fps HTML5 horde survivor with 6 evolving weapons, 3 heroes, daily seeded runs & 5-min Boss + Endless Mode | [EN](https://acfun233333-boop.github.io/crypt-survivors/) · [中文](https://acfun233333-boop.github.io/crypt-survivors/zh/) |
