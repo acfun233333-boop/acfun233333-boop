@@ -3,7 +3,8 @@
 Welcome! I build fast, 100% static, zero-login **gaming math calculators, strategy walkthroughs, and 60fps HTML5 browser games** — available in **English, Japanese (日本語), Spanish (Español), and Portuguese (Português)**.
 
 🌐 **All-in-One Live Hub:** https://acfun233333-boop.github.io/  
-🐦 **Updates & Demos on X:** https://x.com/acfun233333
+🐦 **Updates & Demos on X:** https://x.com/acfun233333  
+▶️ **Video Guides & Shorts on YouTube:** https://www.youtube.com/channel/UCQsOxwZiutK7XZDZH1ahN2w
 
 ---
 
